@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "plugins": [
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ]
+    ],
+
+    "name": "Cooptalite",
+    "slug": "Cooptalite",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/CooptaliteInverted.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#00aaa8"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rayenzoro.Cooptalite"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/CooptaliteInverted.png",
+        "backgroundColor": "#00aaa8"
+      },
+      "package": "com.rayenzoro.Cooptalite"
+    },
+    "web": {
+      "favicon": "./assets/images/CooptaliteInverted.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "131484f7-ba94-4a19-bde1-3fd2f5e8ce81"
+      }
+    }
+  }
+}
